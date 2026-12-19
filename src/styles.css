@@ -1,0 +1,4 @@
+﻿body { margin: 0; font-family: system-ui, sans-serif; background: #0b1320; color: #e2e8f0; }
+.wrap { max-width: 640px; margin: 48px auto; padding: 24px; display: grid; gap: 12px; }
+input, button { padding: 10px 12px; border-radius: 8px; border: 1px solid #334155; }
+button { background: #0ea5e9; color: #08111e; font-weight: 600; cursor: pointer; }

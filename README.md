@@ -41,6 +41,7 @@ password-guardian-web/
 ├── docs/
 │   └── submission.md         # Supporting notes for CS_PasswordGuardian_Saraswati.pdf
 └── src/                      # Optional future local/reference implementation files
+```
 
 ## 🚀 Deployment & Verification Instructions
 

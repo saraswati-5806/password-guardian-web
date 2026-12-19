@@ -35,12 +35,12 @@ The application is structured around zero-trust client boundaries, deterministic
 
 ## 📂 File System Layout
 
-
+```text
 password-guardian-web/
-â”œâ”€â”€ README.md                 # Project architecture, usage guide, and capstone notes
-â”œâ”€â”€ docs/
-â”‚   â””â”€â”€ submission.md         # Supporting notes for CS_PasswordGuardian_Saraswati.pdf
-â””â”€â”€ src/                      # Optional future local/reference implementation files
+├── README.md                 # Project architecture, usage guide, and capstone notes
+├── docs/
+│   └── submission.md         # Supporting notes for CS_PasswordGuardian_Saraswati.pdf
+└── src/                      # Optional future local/reference implementation files
 
 ## 🚀 Deployment & Verification Instructions
 

@@ -1,8 +1,8 @@
-﻿# ðŸ›¡ï¸ Password Guardian - Web Security & Credential Resilience Suite
+# 🛡️ Password Guardian - Web Security & Credential Resilience Suite
 
 Password Guardian is a responsive client-side cybersecurity web application built to evaluate credential resilience, estimate entropy, and generate strong passwords without transmitting secrets to external servers. Engineered around browser-native execution loops, the application computes strength scores, pattern penalties, and random generation locallyâ€”meaning no backend credential vault or external database runtime is required to operate the core interface.
 
-## ðŸ’¡ Engineering Architecture Directive
+## 💡 Engineering Architecture Directive
 
 The application is structured around zero-trust client boundaries, deterministic heuristics, and privacy-preserving telemetry.
 
@@ -10,7 +10,7 @@ The application is structured around zero-trust client boundaries, deterministic
 - **Heuristic + Entropy Scoring:** Combines character-pool entropy estimates with checks for leaked defaults, repetition, and sequential keyboard patterns, plus offline crack-time estimates.
 - **Anonymized Telemetry Counters:** Tracks aggregate operational metrics (analyses count, generated count, average score, length, and event labels) without retaining plaintext credentials.
 
-## ðŸ› ï¸ Tech Stack Matrix
+## 🛠️ Tech Stack Matrix
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
@@ -20,7 +20,7 @@ The application is structured around zero-trust client boundaries, deterministic
 | Audit Telemetry | Browser Memory / Local State | Session-level counters and anonymized event summaries. |
 | Reference Roadmap | Python / Flask / SQLite (Planned) | Optional backend architecture notes for future multi-user logging. |
 
-## âœ¨ Features Log
+## ✨ Features Log
 
 1. **Live Password Strength Analyzer**
    - **Real-Time Evaluation:** Scores inputs on a `0â€“100` scale with visual strength bars, entropy in bits, and estimated offline crack time.
@@ -33,7 +33,7 @@ The application is structured around zero-trust client boundaries, deterministic
 4. **Security Awareness FAQ**
    - **Guided Reference:** Covers brute-force attacks, password length, phishing mechanics, MFA selection, and credential hygiene.
 
-## ðŸ“‚ File System Layout
+## 📂 File System Layout
 
 
 password-guardian-web/
@@ -42,7 +42,7 @@ password-guardian-web/
 â”‚   â””â”€â”€ submission.md         # Supporting notes for CS_PasswordGuardian_Saraswati.pdf
 â””â”€â”€ src/                      # Optional future local/reference implementation files
 
-## ðŸš€ Deployment & Verification Instructions
+## 🚀 Deployment & Verification Instructions
 
 This repository documents the Password Guardian capstone submission (CS_PasswordGuardian_Saraswati.pdf) and its interactive preview verification.   
 
@@ -62,6 +62,6 @@ cd password-guardian-web
 3. Confirm repository visibility is set to Public before submitting the link on the internship portal.   
 
 
-## ðŸ›¡ï¸ Privacy & Session Reset Routine
+## 🛡️ Privacy & Session Reset Routine
 Because all checks run locally in the browser, closing or refreshing the preview tab clears transient UI stateâ€”no server-side database wipe is required. If a browser-stored audit counter persists across reloads, clear site storage for that origin in DevTools (Application / Storage â†’ Clear site data) and reload.
 

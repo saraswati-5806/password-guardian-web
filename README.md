@@ -51,6 +51,7 @@ This repository documents the Password Guardian capstone submission (CS_Password
 2. Git (optional, only if cloning or pushing updates locally).   
 
 ## Local Inspection Sequence
+
 1. Clone the repository:
 
 ```Bash
@@ -63,5 +64,5 @@ cd password-guardian-web
 
 
 ## 🛡️ Privacy & Session Reset Routine
-Because all checks run locally in the browser, closing or refreshing the preview tab clears transient UI stateâ€”no server-side database wipe is required. If a browser-stored audit counter persists across reloads, clear site storage for that origin in DevTools (Application / Storage â†’ Clear site data) and reload.
+Because all checks run locally in the browser, closing or refreshing the preview tab clears transient UI stateâ€”no server-side database wipe is required. If a browser-stored audit counter persists across reloads, clear site storage for that origin in DevTools (Application / Storage → Clear site data) and reload.
 

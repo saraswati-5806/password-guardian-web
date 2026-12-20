@@ -38,9 +38,12 @@ The application is structured around zero-trust client boundaries, deterministic
 ```text
 password-guardian-web/
 ├── README.md                 # Project architecture, usage guide, and capstone notes
-└── src/
+├── requirements.txt
+├── app.py
+├── templates/
+|   └── index.html            # Main application layout
+└── static/
     ├── app.js                # Client-side strength scoring and generator logic
-    ├── index.html            # Main application layout
     └── styles.css            # Dark-slate styling and controls
 
 ```

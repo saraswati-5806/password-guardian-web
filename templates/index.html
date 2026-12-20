@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Guardian Web</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Password Guardian Web</h1>
+      <p>Analyze password strength, measure entropy, and generate cryptographically strong passwords.</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Password Strength Analyzer</h2>
+      <div class="input-row">
+        <input id="pwdInput" type="password" placeholder="Enter a password to analyze..." />
+        <button id="toggleBtn" class="secondary" type="button">Show</button>
+        <button id="analyzeBtn" type="button">Analyze</button>
+      </div>
+
+      <div id="resultBox" class="result hidden">
+        <div class="metrics">
+          <div><span class="label">Score</span><strong id="scoreVal">0/100</strong></div>
+          <div><span class="label">Rating</span><strong id="ratingBadge">-</strong></div>
+          <div><span class="label">Entropy</span><strong id="entropyVal">0 bits</strong></div>
+          <div><span class="label">Length</span><strong id="lenVal">0</strong></div>
+        </div>
+        <div class="bar-bg"><div id="barFill" class="bar-fill"></div></div>
+        <h3>Recommendations</h3>
+        <ul id="tipsList"></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Cryptographic Password Generator</h2>
+      <div class="controls">
+        <label>Length: <strong id="genLenLabel">16</strong>
+          <input id="genLen" type="range" min="12" max="32" value="16" />
+        </label>
+        <label><input id="optUpper" type="checkbox" checked /> Uppercase</label>
+        <label><input id="optLower" type="checkbox" checked /> Lowercase</label>
+        <label><input id="optDigit" type="checkbox" checked /> Numbers</label>
+        <label><input id="optSpecial" type="checkbox" checked /> Symbols</label>
+      </div>
+      <div class="input-row">
+        <input id="genOutput" type="text" readonly placeholder="Click Generate..." />
+        <button id="genBtn" type="button">Generate</button>
+        <button id="copyBtn" class="secondary" type="button">Copy</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Anonymized Audit Log (SQLite — No Raw Passwords Stored)</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Timestamp</th><th>Length</th><th>Score</th><th>Rating</th><th>Entropy</th></tr>
+        </thead>
+        <tbody id="historyBody">
+          <tr><td colspan="6">No checks logged yet.</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

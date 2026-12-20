@@ -62,7 +62,7 @@ This repository documents the Password Guardian capstone submission (`CS_Passwor
 1. Clone the repository:
 
 ```bash
-git clone [https://github.com/saraswati-5806/password-guardian-web.git](https://github.com/saraswati-5806/password-guardian-web.git)
+git clone (https://github.com/saraswati-5806/password-guardian-web.git)
 cd password-guardian-web
 
 ```

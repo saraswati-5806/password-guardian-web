@@ -1,6 +1,6 @@
 # 🛡️ Password Guardian - Web Security & Credential Resilience Suite
 
-Password Guardian is a responsive client-side cybersecurity web application built to evaluate credential resilience, estimate entropy, and generate strong passwords without transmitting secrets to external servers. Engineered around browser-native execution loops, the application computes strength scores, pattern penalties, and random generation locallyâ€”meaning no backend credential vault or external database runtime is required to operate the core interface.
+Password Guardian is a responsive client-side cybersecurity web application built to evaluate credential resilience, estimate entropy, and generate strong passwords without transmitting secrets to external servers. Engineered around browser-native execution loops, the application computes strength scores, pattern penalties, and random generation locally—meaning no backend credential vault or external database runtime is required to operate the core interface.
 
 ## 💡 Engineering Architecture Directive
 
@@ -23,7 +23,7 @@ The application is structured around zero-trust client boundaries, deterministic
 ## ✨ Features Log
 
 1. **Live Password Strength Analyzer**
-   - **Real-Time Evaluation:** Scores inputs on a `0â€“100` scale with visual strength bars, entropy in bits, and estimated offline crack time.
+   - **Real-Time Evaluation:** Scores inputs on a `0–100` scale with visual strength bars, entropy in bits, and estimated offline crack time.
    - **Actionable Remediation:** Flags common passwords, predictable digit suffixes, short lengths, and missing character classes.
 2. **Cryptographic Password Generator**
    - **Configurable Pools:** Toggle Lowercase (`a-z`), Uppercase (`A-Z`), Numbers (`0-9`), and Symbols (`!@#$`) across a slider range.
@@ -38,32 +38,36 @@ The application is structured around zero-trust client boundaries, deterministic
 ```text
 password-guardian-web/
 ├── README.md                 # Project architecture, usage guide, and capstone notes
-├── docs/
-│   └── submission.md         # Supporting notes for CS_PasswordGuardian_Saraswati.pdf
-└── src/                      # Optional future local/reference implementation files
+└── src/
+    ├── app.js                # Client-side strength scoring and generator logic
+    ├── index.html            # Main application layout
+    └── styles.css            # Dark-slate styling and controls
+
 ```
 
 ## 🚀 Deployment & Verification Instructions
 
-This repository documents the Password Guardian capstone submission (CS_PasswordGuardian_Saraswati.pdf) and its interactive preview verification.   
+This repository documents the Password Guardian capstone submission (`CS_PasswordGuardian_Saraswati.pdf`) and its interactive preview verification.
 
-## Prerequisites 
+### Prerequisites
+
 1. A modern desktop browser (Chrome, Edge, or Firefox) with JavaScript and Web Crypto enabled.
-2. Git (optional, only if cloning or pushing updates locally).   
+2. Git (optional, only if cloning or pushing updates locally).
 
-## Local Inspection Sequence
+### Local Inspection Sequence
 
 1. Clone the repository:
 
-```Bash
+```bash
 git clone [https://github.com/saraswati-5806/password-guardian-web.git](https://github.com/saraswati-5806/password-guardian-web.git)
 cd password-guardian-web
+
 ```
-2. Open README.md or review the verified UI captures inside the capstone PDF submission (CS_PasswordGuardian_Saraswati.pdf).   
 
-3. Confirm repository visibility is set to Public before submitting the link on the internship portal.   
-
+2. Open `README.md` or review the verified UI captures inside the capstone PDF submission (`CS_PasswordGuardian_Saraswati.pdf`).
+3. Confirm repository visibility is set to Public before submitting the link on the internship portal.
 
 ## 🛡️ Privacy & Session Reset Routine
-Because all checks run locally in the browser, closing or refreshing the preview tab clears transient UI stateâ€”no server-side database wipe is required. If a browser-stored audit counter persists across reloads, clear site storage for that origin in DevTools (Application / Storage → Clear site data) and reload.
+
+Because all checks run locally in the browser, closing or refreshing the preview tab clears transient UI state—no server-side database wipe is required. If a browser-stored audit counter persists across reloads, clear site storage for that origin in DevTools (**Application / Storage → Clear site data**) and reload.
 
